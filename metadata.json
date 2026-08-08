@@ -1,0 +1,6 @@
+{
+  "name": "CoachFlow",
+  "description": "AI-powered coaching management platform for coaches to automate scheduling, client insights, attendance, and revenue scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
